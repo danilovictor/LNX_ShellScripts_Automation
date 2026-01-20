@@ -51,7 +51,4 @@ service --status-all | tee -a "$LOGFILE"
 echo
 echo >> "$LOGFILE"
 echo "Validação finalizada. Log gerado em $LOGFILE"
-cd /tmp/ && cp $LOGFILE /mnt/e/TESTECOPY
-echo
-echo " Transferência realizada para máquina de destino "
 echo

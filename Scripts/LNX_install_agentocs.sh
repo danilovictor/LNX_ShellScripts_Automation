@@ -6,7 +6,7 @@
 
 # Dados OCS Inventory
 
-Server='http://192.168.70.125/ocsinventory'
+Server='http:///ocsinventory'
 
 # Script para instalar o ocsinventory-agent no Ubuntu 22.04 (jammy)
 
@@ -30,7 +30,7 @@ echo " Instalação concluída com sucesso!"
 
 echo " Atualizando arquivo de configuração OCS "
 
-server_ocs="http://192.168.70.125/ocsinventory"
+server_ocs="http:///ocsinventory"
 logfile_ocs="/var/log/ocs-inventory-agent.log"
 
 sed -i "s/^tag/tag={hostname}/" /etc/ocsinventory-agent/ocsinventory-agent.cfg
@@ -52,4 +52,4 @@ systemctl status ocsinventory-agent
 
 echo " Executando Inventário do OCS Iventory "
 
-ocsinventory-agent --server http://192.168.70.125/ocsinventory
+ocsinventory-agent --server http:///ocsinventory

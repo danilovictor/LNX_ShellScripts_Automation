@@ -4,7 +4,7 @@
 # Data: $(date +"%d/%m/%Y")
 
 # ======== CONFIGURAÇÕES ========
-ZBX_SERVER="192.168.70.120"   # IP do servidor Zabbix
+ZBX_SERVER=""   # IP do servidor Zabbix
 ZBX_HOSTNAME=$(hostname)  # Nome do host no Zabbix
 ZBX_VERSION="7.0"
 
